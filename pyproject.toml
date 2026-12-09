@@ -30,7 +30,7 @@ dependencies = [
 # separately (e.g. `npm install -g eslint`) if you want that sub-runner.
 rules = [
     "ruff>=0.17.6",
-    "semgrep>=1.187.0",
+    "semgrep>=1.188.0",
 ]
 
 # Only needed for --frappe-db-config -- a niche, opt-in feature most installs
