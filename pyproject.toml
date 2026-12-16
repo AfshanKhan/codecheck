@@ -64,7 +64,7 @@ dev = [
     "waitress>=3.0",
     "pytest>=9.2.0",
     "ruff>=0.17.7",
-    "ty>=1.2.0",
+    "ty>=1.4.0",
 ]
 
 [tool.ruff]
